@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="fr" data-theme="light">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BanaX — Produits digitaux &amp; services web | Bana Taghue Evrard Jordan</title>
+  <meta name="description"
+    content="BanaX, par Bana Taghue Evrard Jordan : produits digitaux sur Maketou et Chariow, sites web, visuels produits, publicité vidéo et automatisation. L'innovation à portée de main." />
+  <meta name="keywords"
+    content="BanaX, Bana Taghue Evrard Jordan, produits digitaux, Maketou, Xenesis, Chariow, création site web, visuels produits, publicité vidéo, automatisation, Cameroun" />
+  <meta name="author" content="Bana Taghue Evrard Jordan" />
+  <meta name="theme-color" content="#f6f7f9" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="canonical" href="https://banax.vercel.app/" />
+
+  <!-- Partage social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:site_name" content="BanaX" />
+  <meta property="og:title" content="BanaX — L'innovation à portée de main" />
+  <meta property="og:description"
+    content="Produits digitaux, sites web, visuels et publicité vidéo par Bana Taghue Evrard Jordan. Découvre les boutiques Maketou & Chariow de BanaX." />
+  <meta property="og:url" content="https://banax.vercel.app/" />
+  <meta property="og:image" content="https://banax.vercel.app/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="BanaX — L'innovation à portée de main" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="BanaX — L'innovation à portée de main" />
+  <meta name="twitter:description"
+    content="Produits digitaux, sites web, visuels et publicité vidéo par Bana Taghue Evrard Jordan." />
+  <meta name="twitter:image" content="https://banax.vercel.app/assets/og-image.png" />
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://api.fontshare.com" />
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
+  <link
+    href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css?v=1" />
+
+  <!-- Thème et langue appliqués avant le premier rendu -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add("js");
+      var get = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
+      var theme = get("banax-theme");
+      if (theme !== "light" && theme !== "dark") {
+        theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      root.setAttribute("data-theme", theme);
+      root.style.colorScheme = theme;
+      var lang = get("banax-lang");
+      if (lang !== "fr" && lang !== "en") {
+        lang = "fr";
+        var list = navigator.languages || [navigator.language || ""];
+        for (var i = 0; i < list.length; i++) {
+          var code = String(list[i] || "").slice(0, 2).toLowerCase();
+          if (code === "fr" || code === "en") { lang = code; break; }
+        }
+      }
+      root.setAttribute("lang", lang);
+    })();
+  </script>
+
+  <noscript>
+    <style>
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+      .menu-toggle { display: none !important; }
+    </style>
+  </noscript>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "BanaX",
+    "alternateName": "BanaX — Bana + X, symbole d'innovation",
+    "slogan": "L'innovation à portée de main",
+    "description": "BanaX accompagne les entrepreneurs avec des produits digitaux (ebooks, guides, packs) et des services : sites web, visuels produits, publicité vidéo et automatisation.",
+    "url": "https://banax.vercel.app/",
+    "image": "https://banax.vercel.app/assets/og-image.png",
+    "logo": "https://banax.vercel.app/assets/favicon.png",
+    "email": "jordanbana216@gmail.com",
+    "telephone": "+237670122216",
+    "founder": {
+      "@type": "Person",
+      "name": "Bana Taghue Evrard Jordan",
+      "jobTitle": "Entrepreneur digital — Master en systèmes d'information et génie logiciel"
+    },
+    "areaServed": "Worldwide",
+    "inLanguage": ["fr", "en"],
+    "sameAs": [
+      "https://www.facebook.com/profile.php?id=61593685726398&mibextid=wwXIfr",
+      "https://xenesis.mymaketou.shop/",
+      "https://axcihjlc.mychariow.co/",
+      "https://wa.me/237670122216"
+    ]
+  }
+  </script>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main" data-i18n="skip">Aller au contenu</a>
+
+  <!-- Icônes SVG -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+      <circle cx="12" cy="12" r="4.2" />
+      <path d="M12 2.4v2.2M12 19.4v2.2M2.4 12h2.2M19.4 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6" />
+    </symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20.5 14.3A8.6 8.6 0 0 1 9.7 3.5a8.7 8.7 0 1 0 10.8 10.8Z" />
+    </symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <path d="M4 7h16M4 12h16M4 17h16" />
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+      <path d="M6 6l12 12M18 6L6 18" />
+    </symbol>
+    <symbol id="i-arrow-ur" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 17 17 7M8 7h9v9" />
+    </symbol>
+    <symbol id="i-arrow-r" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 12h15M13 6l6 6-6 6" />
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4.5 12.5l5 5 10-11" />
+    </symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.48.7.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.69.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26C2.16 6.46 6.6 2.02 12.05 2.02c2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.43 9.89-9.88 9.89M20.46 3.49A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.09.55 4.14 1.59 5.94L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.17-1.24-6.16-3.49-8.41" />
+    </symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.43c0-3 1.79-4.67 4.53-4.67 1.31 0 2.69.24 2.69.24v2.95h-1.51c-1.49 0-1.96.93-1.96 1.87v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07Z" />
+    </symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.34-.04.6.05.88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.04-.1Z" />
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2.8" y="4.8" width="18.4" height="14.4" rx="3" />
+      <path d="m4 7 8 6 8-6" />
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6.2 3h3l1.4 4.2-2 1.5a15.4 15.4 0 0 0 6.7 6.7l1.5-2L21 14.8v3a2.8 2.8 0 0 1-3 2.8A17.6 17.6 0 0 1 3.4 6a2.8 2.8 0 0 1 2.8-3Z" />
+    </symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2.4" />
+      <path d="M15.5 5.5v-.6A2.4 2.4 0 0 0 13.1 2.5H5.9A2.4 2.4 0 0 0 3.5 4.9v7.2a2.4 2.4 0 0 0 2.4 2.4h.6" />
+    </symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="3.5" width="18" height="17" rx="2.6" />
+      <path d="M3 9h18M9.5 9v11.5" />
+    </symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3a9 9 0 0 0 0 18c1.4 0 2.2-.8 2.2-1.9 0-.6-.2-1-.5-1.4-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h1.4A4.4 4.4 0 0 0 21 10c0-3.9-4-7-9-7Z" />
+      <circle cx="7.6" cy="11.2" r="1" fill="currentColor" stroke="none" />
+      <circle cx="10" cy="7.4" r="1" fill="currentColor" stroke="none" />
+      <circle cx="14.4" cy="7.4" r="1" fill="currentColor" stroke="none" />
+    </symbol>
+    <symbol id="i-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2.8" y="6" width="12.6" height="12" rx="2.6" />
+      <path d="m15.4 10.5 5.8-3.2v9.4l-5.8-3.2M7 10.5v3" />
+    </symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="6.5" y="6.5" width="11" height="11" rx="2.4" />
+      <rect x="9.8" y="9.8" width="4.4" height="4.4" rx="1" />
+      <path d="M9.5 3v3.5M14.5 3v3.5M9.5 17.5V21M14.5 17.5V21M3 9.5h3.5M3 14.5h3.5M17.5 9.5H21M17.5 14.5H21" />
+    </symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3.2l1.6 4.3 4.3 1.6-4.3 1.6L12 15l-1.6-4.3L6.1 9.1l4.3-1.6L12 3.2ZM18.8 14.4l.9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9.9-2.3ZM5 15.2l.7 1.8 1.8.7-1.8.7L5 20.2l-.7-1.8-1.8-.7 1.8-.7.7-1.8Z" />
+    </symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 8h14l1 12.5H4L5 8Z" />
+      <path d="M8.5 8V6.4a3.5 3.5 0 0 1 7 0V8" />
+    </symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M3.4 9.5h17.2M3.4 14.5h17.2M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9S9.6 5.5 12 3Z" />
+    </symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3 4.5 6v5.5c0 4.6 3.2 7.9 7.5 9.5 4.3-1.6 7.5-4.9 7.5-9.5V6L12 3Z" />
+      <path d="m8.8 12 2.2 2.2 4.2-4.4" />
+    </symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M13.2 2.5 4.6 13.4h6.1l-.9 8.1 8.6-10.9h-6.1l.9-8.1Z" />
+    </symbol>
+  </svg>
+
+  <!-- Bandeau d'annonce -->
+  <div class="banner" id="banner">
+    <div class="banner-inner">
+      <p class="banner-text">
+        <span class="banner-dot" aria-hidden="true"></span>
+        <span data-i18n="banner.text">Nouveau : la boutique Xenesis est en ligne.</span>
+        <a href="https://xenesis.mymaketou.shop/" target="_blank" rel="noopener noreferrer" class="banner-link">
+          <span data-i18n="banner.link">Découvrir les produits</span>
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur" /></svg>
+        </a>
+      </p>
+      <button class="banner-close" id="banner-close" type="button" aria-label="Fermer le bandeau" data-i18n-aria="banner.close">
+        <svg class="icon" aria-hidden="true"><use href="#i-close" /></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- En-tête -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="BanaX">
+        <span class="brand-mark" aria-hidden="true">
+          <img class="mark mark-light" src="assets/mark-light.png" alt="" width="36" height="36" />
+          <img class="mark mark-dark" src="assets/mark-dark.png" alt="" width="36" height="36" />
+        </span>
+        <span class="brand-name">Bana<span class="brand-x">X</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale" data-i18n-aria="nav.label">
+        <a href="#about" data-i18n="nav.about">À propos</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#boutiques" data-i18n="nav.shops">Boutiques</a>
+        <a href="#methode" data-i18n="nav.process">Méthode</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Langue" data-i18n-aria="lang.label">
+          <button class="lang-btn is-active" type="button" data-lang="fr" aria-pressed="true">FR</button>
+          <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Activer le mode sombre" aria-pressed="false">
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon" /></svg>
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun" /></svg>
+        </button>
+        <a class="btn btn-sm btn-primary header-cta" href="https://wa.me/237670122216?text=Bonjour%20Jordan%2C%20je%20souhaite%20discuter%20d%27un%20projet." target="_blank" rel="noopener noreferrer" data-wa="general">
+          <span data-i18n="nav.cta">Me contacter</span>
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur" /></svg>
+        </a>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Ouvrir le menu" data-i18n-aria="nav.menuOpen" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu" /></svg>
+          <svg class="icon icon-close" aria-hidden="true"><use href="#i-close" /></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu mobile -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav aria-label="Navigation mobile" data-i18n-aria="nav.labelMobile">
+      <a href="#about" data-i18n="nav.about">À propos</a>
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#boutiques" data-i18n="nav.shops">Boutiques</a>
+      <a href="#methode" data-i18n="nav.process">Méthode</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a class="mobile-contact" href="https://wa.me/237670122216" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+        <span>+237 670 12 22 16</span>
+      </a>
+      <a class="mobile-contact" href="mailto:jordanbana216@gmail.com">
+        <svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg>
+        <span>jordanbana216@gmail.com</span>
+      </a>
+      <div class="mobile-socials">
+        <a href="https://www.facebook.com/profile.php?id=61593685726398&amp;mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook" data-i18n-aria="social.facebook">
+          <svg class="icon" aria-hidden="true"><use href="#i-facebook" /></svg>
+        </a>
+        <a href="https://xenesis.mymaketou.shop/" target="_blank" rel="noopener noreferrer" aria-label="Maketou — Xenesis" data-i18n-aria="social.maketou">
+          <svg class="icon" aria-hidden="true"><use href="#i-bag" /></svg>
+        </a>
+        <a href="https://www.tiktok.com/@bana.exe3" target="_blank" rel="noopener noreferrer" aria-label="TikTok" data-i18n-aria="social.tiktok">
+          <svg class="icon" aria-hidden="true"><use href="#i-tiktok" /></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- Héros -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow" data-reveal>
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span data-i18n="hero.eyebrow">Bana Taghue Evrard Jordan · Entrepreneur digital</span>
+            </p>
+            <h1 class="hero-title" id="hero-title" data-reveal data-i18n-html="hero.title">
+              Des outils digitaux qui font <span class="grad">avancer ton business</span>.
+            </h1>
+            <p class="hero-lead" data-reveal data-i18n="hero.lead">
+              Produits digitaux, sites web, visuels et publicité vidéo. BanaX réunit tout ce qu'il faut pour lancer,
+              vendre et faire grandir ton projet — avec un accompagnement clair, du premier message à la livraison.
+            </p>
+            <div class="hero-cta" data-reveal>
+              <a class="btn btn-primary" href="#boutiques">
+                <span data-i18n="hero.cta1">Explorer mes produits</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-r" /></svg>
+              </a>
+              <a class="btn btn-ghost" href="https://wa.me/237670122216?text=Bonjour%20Jordan%2C%20je%20souhaite%20discuter%20d%27un%20projet." target="_blank" rel="noopener noreferrer" data-wa="general">
+                <svg class="icon icon-wa" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+                <span data-i18n="hero.cta2">Discuter sur WhatsApp</span>
+              </a>
+            </div>
+            <p class="hero-note" data-reveal>
+              <svg class="icon" aria-hidden="true"><use href="#i-bolt" /></svg>
+              <span data-i18n="hero.note">Réponse sous 24 h · Devis gratuit · FR / EN</span>
+            </p>
+          </div>
+
+          <div class="hero-visual" data-reveal>
+            <div class="portrait-frame">
+              <figure class="portrait-card">
+                <img src="assets/portrait.jpg" alt="Portrait de Bana Taghue Evrard Jordan, fondateur de BanaX" width="620" height="825" data-i18n-alt="portrait.alt" />
+                <div class="portrait-shade" aria-hidden="true"></div>
+                <div class="portrait-top">
+                  <span class="status-pill"><span class="status-dot" aria-hidden="true"></span><span data-i18n="hero.available">Disponible pour missions</span></span>
+                </div>
+                <figcaption class="portrait-caption">
+                  <span class="caption-name">Bana Taghue Evrard Jordan</span>
+                  <span class="caption-role" data-i18n="hero.role">Master en SI &amp; génie logiciel</span>
+                </figcaption>
+              </figure>
+            </div>
+            <div class="stamp" aria-hidden="true">
+              <svg viewBox="0 0 120 120" class="stamp-ring">
+                <defs>
+                  <path id="stampPath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" />
+                </defs>
+                <text><textPath href="#stampPath">BANA + X · INNOVATION · BANA + X · INNOVATION · </textPath></text>
+              </svg>
+              <span class="stamp-center">+X</span>
+            </div>
+          </div>
+        </div>
+
+        <dl class="hero-stats" data-reveal>
+          <div class="stat">
+            <dt class="stat-value">5<span>+</span></dt>
+            <dd class="stat-label" data-i18n="stats.1">ans d'expérience digitale</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat-value">2</dt>
+            <dd class="stat-label" data-i18n="stats.2">boutiques en ligne</dd>
+          </div>
+          <div class="stat">
+            <dt class="stat-value">100<span>%</span></dt>
+            <dd class="stat-label" data-i18n="stats.3">projets sur mesure</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Bandeau défilant -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Produits digitaux</span><i>✦</i><span>Sites web</span><i>✦</i><span>Visuels &amp; branding</span><i>✦</i><span>Publicité vidéo</span><i>✦</i><span>Automatisation</span><i>✦</i><span>Conseil</span><i>✦</i>
+        </div>
+        <div class="marquee-group">
+          <span>Produits digitaux</span><i>✦</i><span>Sites web</span><i>✦</i><span>Visuels &amp; branding</span><i>✦</i><span>Publicité vidéo</span><i>✦</i><span>Automatisation</span><i>✦</i><span>Conseil</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- À propos -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-intro">
+          <p class="eyebrow" data-reveal><span class="eyebrow-num">01</span><span data-i18n="about.eyebrow">À propos</span></p>
+          <h2 class="section-title" id="about-title" data-reveal data-i18n-html="about.title">
+            Derrière BanaX,<br /> il y a <span class="grad">Jordan</span>.
+          </h2>
+          <blockquote class="about-quote" data-reveal>
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p data-i18n="about.quote">Bana + X, symbole d'innovation : le X de ce qu'on ose créer, et de ce qu'on explore ensemble.</p>
+          </blockquote>
+        </div>
+
+        <div class="about-body">
+          <p class="about-lead" data-reveal data-i18n="about.lead">
+            Je m'appelle Bana Taghue Evrard Jordan. Master en systèmes d'information et génie logiciel, je transforme
+            des idées en outils concrets : un site qui présente clairement ton activité, un visuel qui arrête le scroll,
+            une vidéo qui donne envie, un produit digital qui se vend.
+          </p>
+          <p class="about-text" data-reveal data-i18n="about.text">
+            Mon approche est simple : comprendre ton besoin, proposer un plan clair, livrer un résultat dont tu es fier.
+            Pas de jargon inutile, pas de promesses en l'air — du travail soigné et un accompagnement humain, en français
+            comme en anglais.
+          </p>
+
+          <div class="about-facts">
+            <div class="fact" data-reveal>
+              <span class="fact-icon"><svg class="icon" aria-hidden="true"><use href="#i-sparkles" /></svg></span>
+              <span class="fact-label" data-i18n="about.f1label">Formation</span>
+              <span class="fact-value" data-i18n="about.f1value">Master en systèmes d'information &amp; génie logiciel</span>
+            </div>
+            <div class="fact" data-reveal style="--delay: 90ms">
+              <span class="fact-icon"><svg class="icon" aria-hidden="true"><use href="#i-bolt" /></svg></span>
+              <span class="fact-label" data-i18n="about.f2label">Expérience</span>
+              <span class="fact-value" data-i18n="about.f2value">5 ans à créer pour le digital</span>
+            </div>
+            <div class="fact" data-reveal style="--delay: 180ms">
+              <span class="fact-icon"><svg class="icon" aria-hidden="true"><use href="#i-globe" /></svg></span>
+              <span class="fact-label" data-i18n="about.f3label">Approche</span>
+              <span class="fact-value" data-i18n="about.f3value">Claire, directe, sans jargon</span>
+            </div>
+          </div>
+
+          <div class="signature" data-reveal>
+            <span class="signature-name">Jordan Bana</span>
+            <span class="signature-role" data-i18n="about.signature">Fondateur de BanaX</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-main">
+            <p class="eyebrow" data-reveal><span class="eyebrow-num">02</span><span data-i18n="services.eyebrow">Services</span></p>
+            <h2 class="section-title" id="services-title" data-reveal data-i18n-html="services.title">
+              Ce que je peux<br /> construire pour toi.
+            </h2>
+            <p class="section-lead" data-reveal data-i18n="services.lead">
+              Des prestations pensées pour les entrepreneurs qui veulent aller vite, sans sacrifier la qualité.
+            </p>
+          </div>
+          <a class="text-link" href="#contact" data-reveal>
+            <span data-i18n="services.link">Un projet ? Parlons-en</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur" /></svg>
+          </a>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card" data-reveal>
+            <div class="service-top">
+              <span class="service-num">01</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-layout" /></svg></span>
+            </div>
+            <h3 data-i18n="services.s1title">Sites web &amp; pages de vente</h3>
+            <p data-i18n="services.s1desc">
+              Un site rapide, responsive et pensé pour convertir. Portfolio, vitrine ou landing page : je structure, je rédige et je développe.
+            </p>
+            <ul class="tag-list">
+              <li data-i18n="services.s1tag1">Site vitrine</li>
+              <li data-i18n="services.s1tag2">Landing page</li>
+              <li data-i18n="services.s1tag3">Responsive</li>
+            </ul>
+            <div class="service-foot">
+              <span class="service-time"><svg class="icon" aria-hidden="true"><use href="#i-bolt" /></svg><span data-i18n="services.s1time">3 à 7 jours</span></span>
+              <a class="service-link" href="#contact" aria-label="Demander un devis pour un site web" data-i18n-aria="services.s1aria">
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur" /></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal style="--delay: 80ms">
+            <div class="service-top">
+              <span class="service-num">02</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-palette" /></svg></span>
+            </div>
+            <h3 data-i18n="services.s2title">Identité &amp; visuels produits</h3>
+            <p data-i18n="services.s2desc">
+              Des visuels qui donnent envie de cliquer. Logos, couvertures, mockups, fiches produits et déclinaisons pour les réseaux sociaux.
+            </p>
+            <ul class="tag-list">
+              <li data-i18n="services.s2tag1">Logo</li>
+              <li data-i18n="services.s2tag2">Covers</li>
+              <li data-i18n="services.s2tag3">Mockups</li>
+            </ul>
+            <div class="service-foot">
+              <span class="service-time"><svg class="icon" aria-hidden="true"><use href="#i-bolt" /></svg><span data-i18n="services.s2time">2 à 4 jours</span></span>
+              <a class="service-link" href="#contact" aria-label="Demander un devis pour des visuels" data-i18n-aria="services.s2aria">
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur" /></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal style="--delay: 160ms">
+            <div class="service-top">
+              <span class="service-num">03</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-video" /></svg></span>
+            </div>
+            <h3 data-i18n="services.s3title">Publicité vidéo &amp; contenu court</h3>
+            <p data-i18n="services.s3desc">
+              Des vidéos courtes qui captent l'attention : script, montage, sous-titres et formats verticaux prêts à publier.
+            </p>
+            <ul class="tag-list">
+              <li data-i18n="services.s3tag1">Reels</li>
+              <li data-i18n="services.s3tag2">TikTok</li>
+              <li data-i18n="services.s3tag3">YouTube</li>
+            </ul>
+            <div class="service-foot">
+              <span class="service-time"><svg class="icon" aria-hidden="true"><use href="#i-bolt" /></svg><span data-i18n="services.s3time">3 à 5 jours</span></span>
+              <a class="service-link" href="#contact" aria-label="Demander un devis pour une vidéo" data-i18n-aria="services.s3aria">
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur" /></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card service-card--accent" data-reveal style="--delay: 240ms">
+            <div class="service-top">
+              <span class="service-num">04</span>
+              <span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-cpu" /></svg></span>
+            </div>
+            <h3 data-i18n="services.s4title">Automatisation &amp; IA</h3>
+            <p data-i18n="services.s4desc">
+              Des workflows qui t'enlèvent les tâches répétitives : réponses, contenus, organisation, assistants et agents sur mesure.
+            </p>
+            <ul class="tag-list">
+              <li data-i18n="services.s4tag1">Workflows</li>
+              <li data-i18n="services.s4tag2">Assistants IA</li>
+              <li data-i18n="services.s4tag3">Productivité</li>
+            </ul>
+            <div class="service-foot">
+              <span class="service-time"><svg class="icon" aria-hidden="true"><use href="#i-bolt" /></svg><span data-i18n="services.s4time">Sur devis</span></span>
+              <a class="service-link" href="#contact" aria-label="Demander un devis pour une automatisation" data-i18n-aria="services.s4aria">
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur" /></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Boutiques -->
+    <section class="section shops" id="boutiques" aria-labelledby="shops-title">
+      <div class="shops-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head--light">
+          <div class="section-head-main">
+            <p class="eyebrow" data-reveal><span class="eyebrow-num">03</span><span data-i18n="shops.eyebrow">Boutiques en ligne</span></p>
+            <h2 class="section-title" id="shops-title" data-reveal data-i18n-html="shops.title">
+              Des produits à télécharger,<br /> prêts à t'aider à avancer.
+            </h2>
+            <p class="section-lead" data-reveal data-i18n="shops.lead">
+              Ebooks, guides et packs : achète en quelques clics sur Maketou ou Chariow, et reçois ton fichier immédiatement.
+            </p>
+          </div>
+          <p class="shops-side-note" data-reveal data-i18n-html="shops.note">
+            Paiement sécurisé<br />Accès immédiat
+          </p>
+        </div>
+
+        <div class="shop-grid">
+          <article class="shop-card shop-card--featured" data-reveal>
+            <div class="shop-head">
+              <span class="shop-logo">X</span>
+              <span class="shop-platform" data-i18n="shops.s1platform">Maketou · Xenesis</span>
+            </div>
+            <h3 class="shop-title" data-i18n="shops.s1title">Xenesis</h3>
+            <p class="shop-desc" data-i18n="shops.s1desc">
+              Le catalogue principal de BanaX : ebooks, guides pratiques et ressources numériques pour créer, vendre et progresser.
+            </p>
+            <ul class="shop-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg><span data-i18n="shops.s1f1">Ebooks et guides actionnables</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg><span data-i18n="shops.s1f2">Accès immédiat après paiement</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg><span data-i18n="shops.s1f3">Fichiers à garder pour toujours</span></li>
+            </ul>
+            <a class="btn btn-primary shop-cta" href="https://xenesis.mymaketou.shop/" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="shops.s1cta">Découvrir Xenesis</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur" /></svg>
+            </a>
+            <span class="shop-badge" data-i18n="shops.badge">Boutique principale</span>
+          </article>
+
+          <article class="shop-card" data-reveal style="--delay: 100ms">
+            <div class="shop-head">
+              <span class="shop-logo shop-logo--alt">C</span>
+              <span class="shop-platform" data-i18n="shops.s2platform">Chariow · Offres</span>
+            </div>
+            <h3 class="shop-title" data-i18n="shops.s2title">Chariow</h3>
+            <p class="shop-desc" data-i18n="shops.s2desc">
+              Des offres complémentaires et des packs à prix malin pour aller plus vite, sans acheter chaque ressource séparément.
+            </p>
+            <ul class="shop-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg><span data-i18n="shops.s2f1">Packs et offres exclusives</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg><span data-i18n="shops.s2f2">Mobile Money et carte bancaire</span></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg><span data-i18n="shops.s2f3">Support direct sur WhatsApp</span></li>
+            </ul>
+            <a class="btn btn-outline-light shop-cta" href="https://axcihjlc.mychariow.co/" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="shops.s2cta">Voir la boutique Chariow</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur" /></svg>
+            </a>
+          </article>
+        </div>
+
+        <ul class="shop-assurance">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-shield" /></svg><span data-i18n="shops.a1">Paiement sécurisé</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-bolt" /></svg><span data-i18n="shops.a2">Téléchargement immédiat</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg><span data-i18n="shops.a3">Support par WhatsApp</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Méthode -->
+    <section class="section process" id="methode" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <div class="section-head-main">
+            <p class="eyebrow" data-reveal><span class="eyebrow-num">04</span><span data-i18n="process.eyebrow">Méthode</span></p>
+            <h2 class="section-title" id="process-title" data-reveal data-i18n-html="process.title">
+              Simple, clair,<br /> sans mauvaise surprise.
+            </h2>
+            <p class="section-lead" data-reveal data-i18n="process.lead">
+              Trois étapes, zéro flou. Tu sais toujours où on en est.
+            </p>
+          </div>
+        </div>
+
+        <div class="step-grid">
+          <article class="step" data-reveal>
+            <span class="step-num">01</span>
+            <h3 data-i18n="process.s1title">Tu me dis tout</h3>
+            <p data-i18n="process.s1desc">
+              Un message WhatsApp ou un e-mail : ton idée, ton besoin, ton budget. Je te réponds sous 24 h avec les bonnes questions.
+            </p>
+          </article>
+          <article class="step" data-reveal style="--delay: 100ms">
+            <span class="step-num">02</span>
+            <h3 data-i18n="process.s2title">Je propose un plan</h3>
+            <p data-i18n="process.s2desc">
+              Périmètre, délais, prix fixe. Tu valides avant que je commence — pas de surprise en cours de route.
+            </p>
+          </article>
+          <article class="step" data-reveal style="--delay: 200ms">
+            <span class="step-num">03</span>
+            <h3 data-i18n="process.s3title">Je construis, tu valides</h3>
+            <p data-i18n="process.s3desc">
+              Je livre, tu testes, on ajuste. Et je reste disponible après la livraison pour que tout roule.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <div class="faq-intro">
+          <p class="eyebrow" data-reveal><span class="eyebrow-num">05</span><span data-i18n="faq.eyebrow">FAQ</span></p>
+          <h2 class="section-title" id="faq-title" data-reveal data-i18n-html="faq.title">
+            Les réponses<br /> avant de te lancer.
+          </h2>
+          <p class="section-lead" data-reveal data-i18n="faq.lead">
+            Une autre question ? Écris-moi directement, je réponds personnellement.
+          </p>
+          <a class="text-link" href="https://wa.me/237670122216?text=Bonjour%20Jordan%2C%20j%27ai%20une%20question." target="_blank" rel="noopener noreferrer" data-wa="question" data-reveal>
+            <svg class="icon icon-wa" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+            <span data-i18n="faq.link">Poser ma question</span>
+          </a>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item is-open">
+            <h3>
+              <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-a1" id="faq-q1">
+                <span data-i18n="faq.q1">Quels services proposes-tu exactement ?</span>
+                <span class="faq-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-ur" /></svg></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1">
+              <div class="faq-a-inner">
+                <p data-i18n="faq.a1">
+                  Sites web et pages de vente, identité visuelle et visuels produits, publicité vidéo courte,
+                  automatisation et assistants IA. Les produits digitaux (ebooks, guides, packs) sont disponibles dans
+                  mes boutiques Maketou et Chariow.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
+                <span data-i18n="faq.q2">Comment acheter un produit digital ?</span>
+                <span class="faq-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-ur" /></svg></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2">
+              <div class="faq-a-inner">
+                <p data-i18n="faq.a2">
+                  Choisis une boutique dans la section Boutiques. Tu arrives sur Maketou ou Chariow, tu paies par Mobile
+                  Money ou carte bancaire, et tu reçois immédiatement le lien de téléchargement.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
+                <span data-i18n="faq.q3">Travailles-tu avec des clients à distance ?</span>
+                <span class="faq-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-ur" /></svg></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3">
+              <div class="faq-a-inner">
+                <p data-i18n="faq.a3">
+                  Oui. Tout se fait à distance par WhatsApp, e-mail ou visioconférence, au Cameroun comme à
+                  l'international. Les paiements internationaux sont possibles via les plateformes utilisées.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
+                <span data-i18n="faq.q4">Combien de temps pour un site web ?</span>
+                <span class="faq-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-ur" /></svg></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4">
+              <div class="faq-a-inner">
+                <p data-i18n="faq.a4">
+                  Compte 3 à 7 jours pour une page de vente ou un site vitrine simple, une fois les textes et les
+                  visuels validés. Pour un projet plus grand, on définit un calendrier ensemble.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
+                <span data-i18n="faq.q5">Quels moyens de paiement acceptes-tu ?</span>
+                <span class="faq-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-ur" /></svg></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5">
+              <div class="faq-a-inner">
+                <p data-i18n="faq.a5">
+                  Mobile Money (Orange Money, MTN MoMo), carte bancaire via Maketou et Chariow, et virement selon le
+                  projet. Le mode de paiement est confirmé avant le début du travail.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">
+                <span data-i18n="faq.q6">Comment démarrer un projet ?</span>
+                <span class="faq-icon" aria-hidden="true"><svg class="icon"><use href="#i-arrow-ur" /></svg></span>
+              </button>
+            </h3>
+            <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6">
+              <div class="faq-a-inner">
+                <p data-i18n="faq.a6">
+                  Envoie-moi un message WhatsApp avec ton besoin et ton échéance. Je te réponds avec une proposition
+                  claire et un devis gratuit sous 24 h.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / CTA -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="cta-panel" data-reveal>
+          <div class="cta-grid" aria-hidden="true"></div>
+          <div class="cta-orb cta-orb--1" aria-hidden="true"></div>
+          <div class="cta-orb cta-orb--2" aria-hidden="true"></div>
+          <p class="eyebrow eyebrow--light" data-i18n="cta.eyebrow">On commence ?</p>
+          <h2 class="cta-title" id="contact-title" data-i18n-html="cta.title">
+            Un projet en tête ?<br /><span class="grad-light">Construisons-le ensemble.</span>
+          </h2>
+          <p class="cta-lead" data-i18n="cta.lead">
+            Raconte-moi ce que tu veux créer. Je te réponds avec une proposition claire et un devis gratuit.
+          </p>
+          <div class="cta-actions">
+            <a class="btn btn-white" href="https://wa.me/237670122216?text=Bonjour%20Jordan%2C%20je%20souhaite%20discuter%20d%27un%20projet." target="_blank" rel="noopener noreferrer" data-wa="general">
+              <svg class="icon icon-wa" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+              <span data-i18n="cta.primary">Démarrer sur WhatsApp</span>
+            </a>
+            <a class="btn btn-outline-light" href="mailto:jordanbana216@gmail.com?subject=Projet%20BanaX">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg>
+              <span data-i18n="cta.secondary">Envoyer un e-mail</span>
+            </a>
+          </div>
+          <div class="cta-contact">
+            <a href="tel:+237670122216">
+              <svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg>
+              <span>+237 670 12 22 16</span>
+            </a>
+            <span class="cta-sep" aria-hidden="true"></span>
+            <a href="mailto:jordanbana216@gmail.com">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg>
+              <span>jordanbana216@gmail.com</span>
+            </a>
+            <button class="copy-btn" type="button" data-copy-email aria-label="Copier l'adresse e-mail" data-i18n-aria="cta.copy">
+              <svg class="icon" aria-hidden="true"><use href="#i-copy" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="BanaX">
+          <span class="brand-mark" aria-hidden="true">
+            <img class="mark mark-light" src="assets/mark-light.png" alt="" width="36" height="36" />
+            <img class="mark mark-dark" src="assets/mark-dark.png" alt="" width="36" height="36" />
+          </span>
+          <span class="brand-name">Bana<span class="brand-x">X</span></span>
+        </a>
+        <p class="footer-tagline" data-i18n="footer.tagline">
+          Bana + X, symbole d'innovation. Des produits digitaux et des services pour les entrepreneurs ambitieux.
+        </p>
+        <div class="footer-socials">
+          <a href="https://wa.me/237670122216" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" data-i18n-aria="social.whatsapp">
+            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61593685726398&amp;mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook" data-i18n-aria="social.facebook">
+            <svg class="icon" aria-hidden="true"><use href="#i-facebook" /></svg>
+          </a>
+          <a href="https://www.tiktok.com/@bana.exe3" target="_blank" rel="noopener noreferrer" aria-label="TikTok" data-i18n-aria="social.tiktok">
+            <svg class="icon" aria-hidden="true"><use href="#i-tiktok" /></svg>
+          </a>
+          <a href="mailto:jordanbana216@gmail.com" aria-label="E-mail" data-i18n-aria="social.email">
+            <svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-col" aria-labelledby="footer-nav-title">
+        <h2 id="footer-nav-title" data-i18n="footer.nav">Navigation</h2>
+        <a href="#about" data-i18n="nav.about">À propos</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#boutiques" data-i18n="nav.shops">Boutiques</a>
+        <a href="#methode" data-i18n="nav.process">Méthode</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      </nav>
+
+      <div class="footer-col">
+        <h2 data-i18n="footer.shops">Boutiques</h2>
+        <a href="https://xenesis.mymaketou.shop/" target="_blank" rel="noopener noreferrer">Xenesis · Maketou <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur" /></svg></a>
+        <a href="https://axcihjlc.mychariow.co/" target="_blank" rel="noopener noreferrer">Chariow <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur" /></svg></a>
+        <a href="https://www.facebook.com/profile.php?id=61593685726398&amp;mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur" /></svg></a>
+      </div>
+
+      <div class="footer-col footer-contact">
+        <h2 data-i18n="footer.contact">Contact</h2>
+        <a href="https://wa.me/237670122216" target="_blank" rel="noopener noreferrer">+237 670 12 22 16</a>
+        <a href="mailto:jordanbana216@gmail.com">jordanbana216@gmail.com</a>
+        <p data-i18n="footer.available">Disponible pour des missions au Cameroun et à l'international.</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> BanaX. <span data-i18n="footer.rights">Tous droits réservés.</span></p>
+      <p class="footer-made"><span data-i18n="footer.made">Conçu avec soin par BanaX</span> <span aria-hidden="true">✦</span> <a href="#top" data-i18n="footer.top">Haut de page</a></p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flottant -->
+  <a class="wa-float" id="wa-float" href="https://wa.me/237670122216?text=Bonjour%20Jordan%2C%20je%20souhaite%20discuter%20d%27un%20projet." target="_blank" rel="noopener noreferrer" aria-label="Discuter sur WhatsApp" data-i18n-aria="social.whatsappCta">
+    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+    <span class="wa-tooltip" data-i18n="social.whatsappCta">Discuter sur WhatsApp</span>
+  </a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" data-i18n="toast.copied">Adresse e-mail copiée.</div>
+
+  <script src="js/app.js?v=1"></script>
+</body>
+
+</html>

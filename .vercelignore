@@ -1,0 +1,10 @@
+# Fichiers non nécessaires au site public
+memoire ia/
+.freebuff/
+node_modules/
+screenshots/
+*.log
+.DS_Store
+Thumbs.db
+vercel-token.txt
+github-token.txt
