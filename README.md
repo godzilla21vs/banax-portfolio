@@ -45,6 +45,8 @@ Puis ouvrir <http://localhost:4173>. Un simple double-clic sur `index.html` fonc
 
 ## Déployer sur Vercel
 
+Dépôt GitHub : [godzilla21vs/banax-portfolio](https://github.com/godzilla21vs/banax-portfolio). Il est connecté au projet Vercel `banax-portfolio` : chaque `git push` sur `main` déclenche un déploiement automatique.
+
 ### Depuis le tableau de bord
 
 1. Pousser le projet sur GitHub.
