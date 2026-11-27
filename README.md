@@ -2,6 +2,8 @@
 
 **Bana + X, symbole d'innovation.**
 
+🌐 **Site en ligne : [https://banax-portfolio.vercel.app](https://banax-portfolio.vercel.app)** (projet Vercel `banax-portfolio`, équipe AfriRaise).
+
 Site vitrine bilingue (français / anglais) de **Bana Taghue Evrard Jordan**, entrepreneur digital. Il réunit les produits digitaux (Maketou, Chariow) et les prestations de services : sites web, visuels produits, publicité vidéo et automatisation.
 
 ## Aperçu
